@@ -42,7 +42,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
   gem "rspec-rails", "~> 7.0.0"
   gem "rswag-specs"
-  gem "factory_bot_rails", "~> 6.4.4"
+  gem "factory_bot_rails", "~> 6.5.1"
   gem "ffaker", "~> 2.20"
   gem "pry-rails"
   gem "pry-byebug"
