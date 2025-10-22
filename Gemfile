@@ -43,7 +43,7 @@ group :development, :test do
   gem "rspec-rails", "~> 7.0.0"
   gem "rswag-specs"
   gem "factory_bot_rails", "~> 6.4.4"
-  gem "ffaker", "~> 2.20"
+  gem "ffaker", "~> 2.25"
   gem "pry-rails"
   gem "pry-byebug"
 end
